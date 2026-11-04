@@ -8,6 +8,7 @@ Esempi di programmazione C++ del canale YouTube [The Linux Nerd](https://www.you
 - 04/06/2025 [gli stream di input e output](https://www.youtube.com/watch?v=aGdu_vmLXsQ) — [`lezioni/lezione-02.01`](lezioni/lezione-02.01)
 - 26/09/2025 [i costrutti iterativi](https://www.youtube.com/watch?v=YLBMxLlWwKo) — [`lezioni/lezione-03`](lezioni/lezione-03), [`lezioni/lezione-03.01`](lezioni/lezione-03.01), [`lezioni/lezione-03.02`](lezioni/lezione-03.02)
 - 14/02/2026 [le funzioni](https://www.youtube.com/watch?v=A5PUSx17lu0) — [`lezioni/lezione-05`](lezioni/lezione-05), [`lezioni/lezione-05.01`](lezioni/lezione-05.01), [`lezioni/lezione-05.02`](lezioni/lezione-05.02)
+- 04/11/2026 [i puntatori in C++ spiegati semplici](https://www.youtube.com/watch?v=4KH0KN9DXHw) — [`lezioni/lezione-04`](lezioni/lezione-04)
 
 ## licenza
 
