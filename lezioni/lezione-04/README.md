@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=4KH0KN9DXHw) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/c-i-puntatori-in-c-spiegati-semplici/)
 
+## installazione
+
+```
+sudo apt install build-essential
+```
+installa g++ e make.
+
 Valore e indirizzo di una variabile, un puntatore a una variabile dello stack e un valore creato nello heap con `new`.
 
 ## compilare ed eseguire
